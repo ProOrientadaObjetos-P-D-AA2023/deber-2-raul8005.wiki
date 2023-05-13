@@ -5,6 +5,7 @@ Una clase es una plantilla que define la estructura y el comportamiento de un ob
 Una clase también puede contener variables, a las que se conoce con el nombre de atributos. Para crear atributos definimos un método especial llamado __init__(), que es invocado por Python automáticamente siempre que se crea una instancia de la clase (conocido también como constructor o inicializador).
 
 Ejemplo de clase:
+
 ![image](https://github.com/ProOrientadaObjetos-P-D-AA2023/deber-2-raul8005/assets/115649621/bda00608-4af1-433c-976a-b62f42a237b8)
 
 
